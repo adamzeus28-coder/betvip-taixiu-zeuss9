@@ -1,0 +1,13 @@
+name = "betvip-taixiu-zeuss9"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "ZEUSS_KV"
+id = "cfcc1efb1d0842f7b11dc515242f94fd"
+preview_id = "cfcc1efb1d0842f7b11dc515242f94fd"
+
+[vars]
+BETVIP_HISTORY_URL = "https://wtx.macminim6.online/v1/tx/lite-sessions?cp=R&cl=R&pf=web&at=7e3996b826aâ7db2232381fab5fb1e9"
+KV_SAVE_LIMIT = "2000"
